@@ -74,7 +74,7 @@ async function run(): Promise<void> {
     console.log(`\nExecuting: npm run ${response.selectedScript}\n`);
 
     // Spawn child process with inherited stdio stream
-    const child = spawn('npm', ['run', response.selectedScript], {
+    const child = spawn('npm run ' +response.selectedScript, {
         stdio: 'inherit',
         shell: true,
     });

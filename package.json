@@ -1,11 +1,19 @@
 {
   "name": "antexe",
-  "version": "1.0.0",
-  "description": "Interactive CLI runner for package.json scripts",
+  "version": "1.0.2",
+  "description": "Interactive CLI script runner for package.json scripts",
   "main": "dist/index.js",
   "bin": {
     "antexe": "dist/index.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nnttoo/antexe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nnttoo/antexe/issues"
+  },
+  "homepage": "https://github.com/nnttoo/antexe#readme",
   "files": [
     "dist"
   ],
